@@ -1,6 +1,3 @@
 # TpGit
 
 hello 
-
-
-inutile
